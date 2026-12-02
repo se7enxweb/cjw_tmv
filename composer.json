@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/cjw_tmv",
     "description": "CJW TMV event feed: the events of the Tourismusverband Mecklenburg-Vorpommern event database for Exponential, imported as content objects and drawn in lists, filters and Layouts blocks",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "Exponential", "Exponential 6", "legacy extension", "events", "TMV", "feed" ],
     "homepage": "https://github.com/se7enxweb/cjw_tmv",
     "license": "GPL-2.0-or-later",
@@ -16,9 +16,10 @@
         "php": ">=8.0",
         "ext-curl": "*",
         "ext-json": "*",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "cjw_tmv",
         "ezpublish-legacy-extension-name": "cjw_tmv"
     }
 }
