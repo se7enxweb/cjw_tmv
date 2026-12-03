@@ -19,6 +19,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "cjw_tmv",
         "ezpublish-legacy-extension-name": "cjw_tmv"
     }

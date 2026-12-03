@@ -53,3 +53,5 @@ See [INSTALL.md](INSTALL.md); the changes per release are in [CHANGELOG.md](CHAN
 ## License
 
 GNU General Public License v2.0 (or any later version), see [LICENSE](LICENSE).
+
+**Official status:** Officially Supported for Exponential 6.
